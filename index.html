@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Pandora Trips by FraVeo</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#A78BC7",
+              secondary: "#8D73AE",
+              background: "#F8F5FA",
+              gradiente1: "#0655AB",
+              gradiente2: "#00D4FF",
+            },
+          },
+        },
+      };
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-background text-gray-700">
+    <!-- NAVBAR -->
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="flex justify-between items-center h-20">
+          <!-- Logo -->
+          <div class="flex items-center gap-3">
+            <img src="img/pandora trips.jpeg" alt="Logo" class="h-14 w-auto" />
+
+            <span class="font-bold text-primary text-xl"> Pandora Trips </span>
+          </div>
+
+          <!-- Menú escritorio -->
+          <ul class="hidden lg:flex items-center gap-8 font-medium">
+            <li><a href="#" class="hover:text-primary">Inicio</a></li>
+
+            <li><a href="#nosotros" class="hover:text-primary">Nosotros</a></li>
+
+            <li>
+              <a href="#servicios" class="hover:text-primary">Servicios</a>
+            </li>
+
+            <li><a href="#reservas" class="hover:text-primary">Reservas</a></li>
+
+            <li><a href="#destinos" class="hover:text-primary">Destinos</a></li>
+
+            <li><a href="#contacto" class="hover:text-primary">Contacto</a></li>
+          </ul>
+
+          <!-- Botón escritorio -->
+          <a
+            href="#reservas"
+            class="hidden lg:block bg-primary text-white px-5 py-3 rounded-xl hover:bg-secondary transition"
+          >
+            Reservar Ahora
+          </a>
+
+          <!-- Botón hamburguesa -->
+          <button id="menuBtn" class="lg:hidden text-primary">
+            <svg
+              id="hamburger"
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-8 h-8"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Menú móvil -->
+      <div id="mobileMenu" class="hidden lg:hidden bg-white border-t">
+        <ul class="flex flex-col">
+          <li>
+            <a class="block px-6 py-4 hover:bg-background" href="#">Inicio</a>
+          </li>
+
+          <li>
+            <a class="block px-6 py-4 hover:bg-background" href="#nosotros"
+              >Nosotros</a
+            >
+          </li>
+
+          <li>
+            <a class="block px-6 py-4 hover:bg-background" href="#servicios"
+              >Servicios</a
+            >
+          </li>
+
+          <li>
+            <a class="block px-6 py-4 hover:bg-background" href="#reservas"
+              >Reservas</a
+            >
+          </li>
+
+          <li>
+            <a class="block px-6 py-4 hover:bg-background" href="#destinos"
+              >Destinos</a
+            >
+          </li>
+
+          <li>
+            <a class="block px-6 py-4 hover:bg-background" href="#contacto"
+              >Contacto</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+
+    <section
+      class="relative h-screen overflow-hidden flex items-center justify-center text-center"
+    >
+      <!-- Fondo con parallax -->
+      <div id="" class="parallax-bg absolute inset-0">
+        <img src="img/header.jpg" class="w-full h-[120%] object-cover" alt="" />
+      </div>
+
+      <!-- Oscurecer imagen -->
+      <div class="absolute inset-0 bg-black/40"></div>
+
+      <!-- Contenido -->
+      <div class="relative z-10 px-6">
+        <p class="uppercase tracking-widest text-white mb-4">
+          Experiencias inolvidables
+        </p>
+
+        <h1 class="text-5xl md:text-7xl font-bold text-white mb-6">
+          Descubre el mundo
+          <br />
+          a tu manera
+        </h1>
+
+        <p class="text-white max-w-2xl mx-auto text-lg">
+          Diseñamos viajes únicos, escapadas de lujo y experiencias que
+          recordarás toda la vida.
+        </p>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+
+    <section id="nosotros" class="py-24 bg-background">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+          <!-- Texto -->
+          <div>
+            <h2 class="text-5xl font-bold text-primary mb-6">Quiénes Somos</h2>
+
+            <p class="text-lg leading-8">
+              No solo vendemos viajes, creamos recuerdos que te acompañarán toda
+              la vida. Somos un equipo apasionado por el mundo, dedicado a
+              transformar cada viaje en una experiencia extraordinaria.
+            </p>
+          </div>
+
+          <!-- Imagen -->
+          <div>
+            <img
+              src="img/nosotros.jpg"
+              alt="Pandora Trips"
+              class="rounded-3xl shadow-xl w-full"
+            />
+          </div>
+        </div>
+
+        <!-- Misión y Visión -->
+
+        <div class="grid md:grid-cols-2 gap-8 mt-20">
+          <!-- Misión -->
+
+          <div
+            class="bg-white rounded-3xl p-10 shadow-lg hover:-translate-y-2 transition duration-300"
+          >
+            <div class="text-5xl mb-6">🎯</div>
+
+            <h3 class="text-3xl font-bold text-primary mb-6">Misión</h3>
+
+            <p class="leading-8 text-gray-600">
+              Hacer posible que más personas cumplan su sueño de viajar,
+              ofreciendo planes de pago accesibles en abonos pequeños, asesoría
+              personalizada y un servicio transparente que brinde confianza,
+              seguridad y tranquilidad en cada etapa de su viaje.
+            </p>
+          </div>
+
+          <!-- Visión -->
+
+          <div
+            class="bg-white rounded-3xl p-10 shadow-lg hover:-translate-y-2 transition duration-300"
+          >
+            <div class="text-5xl mb-6">🌎</div>
+
+            <h3 class="text-3xl font-bold text-primary mb-6">Visión</h3>
+
+            <p class="leading-8 text-gray-600">
+              Ser la agencia de viajes líder y más confiable en la planificación
+              de experiencias accesibles, reconocida por ayudar a nuestros
+              clientes a viajar sin preocupaciones mediante esquemas de pago
+              flexibles, atención excepcional y el compromiso de convertir cada
+              viaje en una experiencia inolvidable.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- VALORES -->
+
+    <section
+      id="valores"
+      class="py-24 bg-gradient-to-b from-gradiente1 via-background to-gradiente2"
+    >
+      <div class="max-w-6xl mx-auto px-6">
+        <!-- Encabezado -->
+        <div class="text-center mb-16">
+          <span
+            class="text-xs font-semibold tracking-[0.3em] text-primary uppercase block mb-4"
+          >
+            Filosofía Empresarial
+          </span>
+
+          <h2 class="text-5xl font-bold text-primary">Nuestros Valores</h2>
+
+          <div class="w-24 h-1 bg-primary rounded-full mx-auto mt-6"></div>
+
+          <p class="text-lg text-gray-500 max-w-3xl mx-auto mt-8 leading-8">
+            Los principios que guían cada experiencia que diseñamos y que nos
+            permiten ofrecer un servicio basado en la confianza, la cercanía y
+            la excelencia.
+          </p>
+        </div>
+
+        <!-- Carrusel -->
+        <div
+          class="relative max-w-3xl mx-auto overflow-hidden rounded-3xl shadow-lg bg-white border border-gray-200 group"
+        >
+          <div
+            id="carouselTrack"
+            class="flex transition-transform duration-700 ease-in-out"
+          >
+            <!-- Confianza -->
+            <div
+              class="min-w-full h-96 flex flex-col items-center justify-center p-10 text-center bg-white"
+            >
+              <div class="p-4 bg-primary/10 text-primary rounded-full mb-8">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  class="size-10"
+                >
+                  <path
+                    d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z"
+                  />
+                </svg>
+              </div>
+
+              <h3 class="text-3xl font-bold text-primary mb-6">Confianza</h3>
+
+              <p class="text-gray-600 text-lg leading-8 max-w-xl">
+                Actuamos con honestidad y transparencia en cada servicio,
+                generando relaciones sólidas y duraderas con nuestros clientes.
+              </p>
+            </div>
+
+            <!-- Responsabilidad -->
+            <div
+              class="min-w-full h-96 flex flex-col items-center justify-center p-10 text-center bg-white"
+            >
+              <div class="p-4 bg-primary/10 text-primary rounded-full mb-8">
+                <svg
+                  class="w-10 h-10"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"
+                  ></path>
+                </svg>
+              </div>
+
+              <h3 class="text-3xl font-bold text-primary mb-6">
+                Responsabilidad
+              </h3>
+
+              <p class="text-gray-600 text-lg leading-8 max-w-xl">
+                Cumplimos nuestros compromisos y brindamos información clara
+                para que cada viaje se realice de forma segura y organizada.
+              </p>
+            </div>
+
+            <!-- Compromiso con el cliente -->
+            <div
+              class="min-w-full h-96 flex flex-col items-center justify-center p-10 text-center bg-white"
+            >
+              <div class="p-4 bg-primary/10 text-primary rounded-full mb-8">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  class="size-10"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M8.25 6.75a3.75 3.75 0 1 1 7.5 0 3.75 3.75 0 0 1-7.5 0ZM15.75 9.75a3 3 0 1 1 6 0 3 3 0 0 1-6 0ZM2.25 9.75a3 3 0 1 1 6 0 3 3 0 0 1-6 0ZM6.31 15.117A6.745 6.745 0 0 1 12 12a6.745 6.745 0 0 1 6.709 7.498.75.75 0 0 1-.372.568A12.696 12.696 0 0 1 12 21.75c-2.305 0-4.47-.612-6.337-1.684a.75.75 0 0 1-.372-.568 6.787 6.787 0 0 1 1.019-4.38Z"
+                    clip-rule="evenodd"
+                  />
+                  <path
+                    d="M5.082 14.254a8.287 8.287 0 0 0-1.308 5.135 9.687 9.687 0 0 1-1.764-.44l-.115-.04a.563.563 0 0 1-.373-.487l-.01-.121a3.75 3.75 0 0 1 3.57-4.047ZM20.226 19.389a8.287 8.287 0 0 0-1.308-5.135 3.75 3.75 0 0 1 3.57 4.047l-.01.121a.563.563 0 0 1-.373.486l-.115.04c-.567.2-1.156.349-1.764.441Z"
+                  />
+                </svg>
+              </div>
+
+              <h3 class="text-3xl font-bold text-primary mb-6">
+                Compromiso con el cliente
+              </h3>
+
+              <p class="text-gray-600 text-lg leading-8 max-w-xl">
+                Ponemos las necesidades de nuestros viajeros en el centro de
+                nuestras decisiones, ofreciendo atención personalizada antes,
+                durante y después del viaje.
+              </p>
+            </div>
+            <!-- Accesibilidad -->
+            <div
+              class="min-w-full h-96 flex flex-col items-center justify-center p-10 text-center bg-white"
+            >
+              <div class="p-4 bg-primary/10 text-primary rounded-full mb-8">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-10"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="m6.115 5.19.319 1.913A6 6 0 0 0 8.11 10.36L9.75 12l-.387.775c-.217.433-.132.956.21 1.298l1.348 1.348c.21.21.329.497.329.795v1.089c0 .426.24.815.622 1.006l.153.076c.433.217.956.132 1.298-.21l.723-.723a8.7 8.7 0 0 0 2.288-4.042 1.087 1.087 0 0 0-.358-1.099l-1.33-1.108c-.251-.21-.582-.299-.905-.245l-1.17.195a1.125 1.125 0 0 1-.98-.314l-.295-.295a1.125 1.125 0 0 1 0-1.591l.13-.132a1.125 1.125 0 0 1 1.3-.21l.603.302a.809.809 0 0 0 1.086-1.086L14.25 7.5l1.256-.837a4.5 4.5 0 0 0 1.528-1.732l.146-.292M6.115 5.19A9 9 0 1 0 17.18 4.64M6.115 5.19A8.965 8.965 0 0 1 12 3c1.929 0 3.716.607 5.18 1.64"
+                  />
+                </svg>
+              </div>
+
+              <h3 class="text-3xl font-bold text-primary mb-6">
+                Accesibilidad
+              </h3>
+
+              <p class="text-gray-600 text-lg leading-8 max-w-xl">
+                Creemos que viajar debe estar al alcance de más personas, por lo
+                que ofrecemos opciones de pago flexibles y adaptadas a
+                diferentes presupuestos.
+              </p>
+            </div>
+
+            <!-- Integridad -->
+            <div
+              class="min-w-full h-96 flex flex-col items-center justify-center p-10 text-center bg-white"
+            >
+              <div class="p-4 bg-primary/10 text-primary rounded-full mb-8">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-10"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M10.05 4.575a1.575 1.575 0 1 0-3.15 0v3m3.15-3v-1.5a1.575 1.575 0 0 1 3.15 0v1.5m-3.15 0 .075 5.925m3.075.75V4.575m0 0a1.575 1.575 0 0 1 3.15 0V15M6.9 7.575a1.575 1.575 0 1 0-3.15 0v8.175a6.75 6.75 0 0 0 6.75 6.75h2.018a5.25 5.25 0 0 0 3.712-1.538l1.732-1.732a5.25 5.25 0 0 0 1.538-3.712l.003-2.024a.668.668 0 0 1 .198-.471 1.575 1.575 0 1 0-2.228-2.228 3.818 3.818 0 0 0-1.12 2.687M6.9 7.575V12m6.27 4.318A4.49 4.49 0 0 1 16.35 15m.002 0h-.002"
+                  />
+                </svg>
+              </div>
+
+              <h3 class="text-3xl font-bold text-primary mb-6">Integridad</h3>
+
+              <p class="text-gray-600 text-lg leading-8 max-w-xl">
+                Trabajamos con ética profesional, respetando los acuerdos y
+                garantizando transparencia en todos nuestros procesos.
+              </p>
+            </div>
+            <!-- Excelencia en el servicio -->
+            <div
+              class="min-w-full h-96 flex flex-col items-center justify-center p-10 text-center bg-white"
+            >
+              <div class="p-4 bg-primary/10 text-primary rounded-full mb-8">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  class="size-10"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M10.788 3.21c.448-1.077 1.976-1.077 2.424 0l2.082 5.006 5.404.434c1.164.093 1.636 1.545.749 2.305l-4.117 3.527 1.257 5.273c.271 1.136-.964 2.033-1.96 1.425L12 18.354 7.373 21.18c-.996.608-2.231-.29-1.96-1.425l1.257-5.273-4.117-3.527c-.887-.76-.415-2.212.749-2.305l5.404-.434 2.082-5.005Z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+              </div>
+
+              <h3 class="text-3xl font-bold text-primary mb-6">
+                Excelencia en el servicio
+              </h3>
+
+              <p class="text-gray-600 text-lg leading-8 max-w-xl">
+                Buscamos superar las expectativas de nuestros clientes mediante
+                una atención amable, eficiente y de calidad.
+              </p>
+            </div>
+            <!-- Pasión por los viajes -->
+            <div
+              class="min-w-full h-96 flex flex-col items-center justify-center p-10 text-center bg-white"
+            >
+              <div class="p-4 bg-primary/10 text-primary rounded-full mb-8">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  class="size-6"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M9.315 7.584C12.195 3.883 16.695 1.5 21.75 1.5a.75.75 0 0 1 .75.75c0 5.056-2.383 9.555-6.084 12.436A6.75 6.75 0 0 1 9.75 22.5a.75.75 0 0 1-.75-.75v-4.131A15.838 15.838 0 0 1 6.382 15H2.25a.75.75 0 0 1-.75-.75 6.75 6.75 0 0 1 7.815-6.666ZM15 6.75a2.25 2.25 0 1 0 0 4.5 2.25 2.25 0 0 0 0-4.5Z"
+                    clip-rule="evenodd"
+                  />
+                  <path
+                    d="M5.26 17.242a.75.75 0 1 0-.897-1.203 5.243 5.243 0 0 0-2.05 5.022.75.75 0 0 0 .625.627 5.243 5.243 0 0 0 5.022-2.051.75.75 0 1 0-1.202-.897 3.744 3.744 0 0 1-3.008 1.51c0-1.23.592-2.323 1.51-3.008Z"
+                  />
+                </svg>
+              </div>
+
+              <h3 class="text-3xl font-bold text-primary mb-6">
+                Pasión por los viajes
+              </h3>
+
+              <p class="text-gray-600 text-lg leading-8 max-w-xl">
+                Nos inspira ayudar a las personas a crear recuerdos inolvidables
+                y descubrir nuevas experiencias alrededor del mundo.
+              </p>
+            </div>
+            <!-- Seguridad -->
+            <div
+              class="min-w-full h-96 flex flex-col items-center justify-center p-10 text-center bg-white"
+            >
+              <div class="p-4 bg-primary/10 text-primary rounded-full mb-8">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-10"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"
+                  />
+                </svg>
+              </div>
+
+              <h3 class="text-3xl font-bold text-primary mb-6">Seguridad</h3>
+
+              <p class="text-gray-600 text-lg leading-8 max-w-xl">
+                Promovemos viajes respaldados por información confiable,
+                proveedores certificados y acompañamiento constante para brindar
+                tranquilidad a nuestros clientes.
+              </p>
+            </div>
+          </div>
+
+          <!-- Flecha izquierda -->
+          <button
+            id="prevBtn"
+            class="absolute top-1/2 left-4 -translate-y-1/2 bg-white text-primary p-3 rounded-full shadow-md hover:bg-primary hover:text-white transition opacity-100 md:opacity-0 md:group-hover:opacity-100"
+          >
+            <svg
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2.5"
+                d="M15.75 19.5L8.25 12l7.5-7.5"
+              ></path>
+            </svg>
+          </button>
+
+          <!-- Flecha derecha -->
+          <button
+            id="nextBtn"
+            class="absolute top-1/2 right-4 -translate-y-1/2 bg-white text-primary p-3 rounded-full shadow-md hover:bg-primary hover:text-white transition opacity-100 md:opacity-0 md:group-hover:opacity-100"
+          >
+            <svg
+              class="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2.5"
+                d="M8.25 4.5l7.5 7.5-7.5 7.5"
+              ></path>
+            </svg>
+          </button>
+
+          <!-- Indicadores -->
+          <div
+            id="indicatorsContainer"
+            class="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-3"
+          ></div>
+        </div>
+      </div>
+    </section>
+    <!-- SERVICIOS -->
+
+    <section id="servicios" class="relative py-24 overflow-hidden">
+      <!-- Imagen de fondo -->
+      <div class="parallax-bg absolute inset-0 bg-cover bg-center">
+        <img src="img/servicios.jpg" class="w-full h-[120%]" alt="" />
+      </div>
+
+      <!-- Capa oscura -->
+      <div class="absolute inset-0 bg-black/50"></div>
+
+      <!-- Contenido -->
+      <div class="relative max-w-6xl mx-auto px-6">
+        <h2 class="text-5xl font-bold text-center text-white mb-16">
+          Nuestros Servicios
+        </h2>
+
+        <div class="space-y-8">
+          <div class="bg-white/90 backdrop-blur rounded-3xl p-8 shadow-lg">
+            <h3 class="text-2xl font-semibold mb-3">✈️ Viajes</h3>
+
+            <p>
+              Planeamos vacaciones nacionales e internacionales adaptadas a tus
+              necesidades.
+            </p>
+          </div>
+
+          <div class="bg-white/90 backdrop-blur rounded-3xl p-8 shadow-lg">
+            <h3 class="text-2xl font-semibold mb-3">🚗 Traslados</h3>
+
+            <p>
+              Coordinamos traslados hacia hoteles, aeropuertos y destinos
+              turísticos.
+            </p>
+          </div>
+
+          <div class="bg-white/90 backdrop-blur rounded-3xl p-8 shadow-lg">
+            <h3 class="text-2xl font-semibold mb-3">🏨 Hospedaje</h3>
+
+            <p>Encontramos opciones de hospedaje que se adapten a tu viaje.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESERVAS -->
+
+    <section id="reservas" class="py-24">
+      <div class="text-center mb-12">
+        <h2 class="text-5xl font-bold text-primary">Busca y Reserva</h2>
+      </div>
+
+      <div class="px-6 md:px-10 lg:px-16 border">
+        <p class="text-center">Espacio de Iframe</p>
+        <iframe class="w-full h-[900px] rounded-3xl" frameborder="0"> </iframe>
+      </div>
+    </section>
+    <!-- DESTINOS -->
+
+    <section id="destinos" class="relative py-24 overflow-hidden">
+      <!-- Imagen de fondo -->
+      <div class="parallax-bg absolute inset-0 bg-cover bg-center">
+        <img src="img/destinos.jpg" class="w-full h-[120%]" alt="" />
+      </div>
+
+      <!-- Capa oscura -->
+      <div class="absolute inset-0 bg-black/50"></div>
+
+      <!-- Contenido -->
+      <div class="relative max-w-7xl mx-auto px-6">
+        <h2 class="text-5xl font-bold text-center text-white mb-16">
+          Destinos Destacados
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="bg-white/90 backdrop-blur rounded-3xl overflow-hidden shadow-xl"
+          >
+            <img
+              src="https://picsum.photos/500/300?1"
+              alt="Cancún"
+              class="w-full h-64 object-cover"
+            />
+
+            <div class="p-6">
+              <h3 class="text-2xl font-semibold">Cancún</h3>
+            </div>
+          </div>
+
+          <div
+            class="bg-white/90 backdrop-blur rounded-3xl overflow-hidden shadow-xl"
+          >
+            <img
+              src="https://picsum.photos/500/300?2"
+              alt="París"
+              class="w-full h-64 object-cover"
+            />
+
+            <div class="p-6">
+              <h3 class="text-2xl font-semibold">París</h3>
+            </div>
+          </div>
+
+          <div
+            class="bg-white/90 backdrop-blur rounded-3xl overflow-hidden shadow-xl"
+          >
+            <img
+              src="https://picsum.photos/500/300?3"
+              alt="Nueva York"
+              class="w-full h-64 object-cover"
+            />
+
+            <div class="p-6">
+              <h3 class="text-2xl font-semibold">Nueva York</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- CONTACTO -->
+
+    <!-- FOOTER -->
+
+    <footer id="contacto" class="bg-gray-900 text-gray-300">
+      <div class="max-w-7xl mx-auto px-6 py-16">
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+          <!-- Logo -->
+          <div>
+            <div class="flex items-center gap-3 mb-6">
+              <img
+                src="img/pandora trips.jpeg"
+                alt="Pandora Trips"
+                class="h-14"
+              />
+
+              <span class="text-2xl font-bold text-white"> Pandora Trips </span>
+            </div>
+
+            <p class="leading-7">
+              Creamos experiencias inolvidables y viajes diseñados especialmente
+              para ti.
+            </p>
+          </div>
+
+          <!-- Navegación -->
+          <div>
+            <h3 class="text-white font-semibold text-xl mb-6">Navegación</h3>
+
+            <ul class="space-y-3">
+              <li><a href="#">Inicio</a></li>
+              <li><a href="#nosotros">Nosotros</a></li>
+              <li><a href="#servicios">Servicios</a></li>
+              <li><a href="#reservas">Reservas</a></li>
+              <li><a href="#destinos">Destinos</a></li>
+            </ul>
+          </div>
+
+          <!-- Contacto -->
+          <div>
+            <h3 class="text-white font-semibold text-xl mb-6">Contáctanos</h3>
+
+            <div class="space-y-4">
+              <p>📞 +52 844 218 2767</p>
+
+              <p>📧 contacto@pandoratrips.com</p>
+
+              <p>📍 Saltillo, Coahuila</p>
+            </div>
+          </div>
+
+          <!-- Mensaje -->
+          <div>
+            <h3 class="text-white font-semibold text-xl mb-6">
+              ¿Planeando tu próximo viaje?
+            </h3>
+
+            <p class="mb-6">
+              Estamos listos para ayudarte a crear experiencias inolvidables.
+            </p>
+
+            <a
+              href="https://wa.me/528442182767"
+              target="_blank"
+              class="inline-block bg-primary px-6 py-3 rounded-xl text-white hover:bg-secondary transition"
+            >
+              Escríbenos por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-gray-700">
+        <div class="max-w-7xl mx-auto px-6 py-6 text-center">
+          <p class="text-sm text-gray-400">
+            © 2026 Pandora Trips by FraVeo · Todos los derechos reservados
+          </p>
+        </div>
+      </div>
+    </footer>
+    <audio id="bgMusic" autoplay loop>
+      <source src="audio/Audio pandora.mp3" type="audio/mpeg" />
+    </audio>
+    <button
+      id="musicBtn"
+      class="fixed bottom-24 right-6 z-50 bg-primary text-white w-14 h-14 rounded-full shadow-lg hover:bg-secondary transition"
+    >
+      🔊
+    </button>
+    <div class="fixed bottom-6 right-6 z-50">
+      <!-- Redes -->
+      <div id="socialMenu" class="hidden flex-col gap-3 mb-3">
+        <a
+          href="https://wa.me/528442182767"
+          target="_blank"
+          class="w-14 h-14 rounded-full bg-green-500 text-white flex items-center justify-center shadow-lg"
+        >
+          💬
+        </a>
+
+        <a
+          href="#"
+          target="_blank"
+          class="w-14 h-14 rounded-full bg-blue-600 text-white flex items-center justify-center shadow-lg"
+        >
+          f
+        </a>
+
+        <a
+          href="#"
+          target="_blank"
+          class="w-14 h-14 rounded-full bg-pink-500 text-white flex items-center justify-center shadow-lg"
+        >
+          📷
+        </a>
+
+        <a
+          href="#"
+          target="_blank"
+          class="w-14 h-14 rounded-full bg-black text-white flex items-center justify-center shadow-lg"
+        >
+          ♪
+        </a>
+      </div>
+
+      <!-- Botón principal -->
+      <button
+        id="socialBtn"
+        class="w-16 h-16 rounded-full bg-primary text-white text-2xl shadow-xl hover:bg-secondary transition"
+      >
+        ☰
+      </button>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
